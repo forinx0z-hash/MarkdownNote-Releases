@@ -2,7 +2,7 @@
 
 Windows 上的本地 Markdown 阅读器和编辑器。双击文件直接阅读，需要修改时点击「编辑」。文件留在原来的目录，不必导入笔记仓库。
 
-**[下载 Windows x64 免费版](https://github.com/forinx0z-hash/MarkdownNote-Releases/releases/latest)** · [所有版本](https://github.com/forinx0z-hash/MarkdownNote-Releases/releases) · [反馈问题](https://github.com/forinx0z-hash/MarkdownNote-Releases/issues)
+**[下载 Windows x64 免费版](https://github.com/forinx0z-hash/MarkdownNote-Releases/releases/latest)** · [所有版本](https://github.com/forinx0z-hash/MarkdownNote-Releases/releases) · [首批用户试用与反馈（欢迎参与）](https://github.com/forinx0z-hash/MarkdownNote-Releases/issues/1) · [所有问题](https://github.com/forinx0z-hash/MarkdownNote-Releases/issues)
 
 ## 第一次使用
 
